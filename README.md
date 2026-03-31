@@ -91,12 +91,3 @@ This project simulates a real-world DevOps scenario where infrastructure provisi
 
 ---
 
-## 📌 Author
-
-Your Name
-
----
-
-## ⭐ Note
-
-This project is designed as a beginner-to-intermediate level DevOps practice to demonstrate automation skills using Ansible.
