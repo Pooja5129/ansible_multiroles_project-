@@ -1,0 +1,4 @@
+---
+# vars file for webserver
+server_name: localhost
+web_port: 80
